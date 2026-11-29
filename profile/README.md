@@ -3,13 +3,26 @@
   <img alt="fnyx-group" src="assets/banner.svg">
 </picture>
 
-fnyx-group makes free apps to help people. The code is open source, and your data stays on your phone, encrypted. There is no account, no advertising and no tracking.
+<h1 align="center">Your phone belongs to you.</h1>
+
+<p align="center">fnyx-group is a non-profit that makes free and open source software. No account, no ads, no tracking. Your data stays with you.</p>
 
 ## Projects
 
-[flust](https://github.com/fnyx-group/flust) is an app to help people quit pornography, including pornography made with AI. It is in development.
+### <img src="assets/flust_f.svg" alt="" height="24"> [flust](https://github.com/fnyx-group/flust)
 
-[fnoise](https://fnyx-group.org/fnoise/) is an app to quiet the noise in your head and on your phone. It is being planned.
+An app to quit porn, including AI-generated porn.<br>
+In development, for iPhone and Android.
+
+### <img src="assets/fnoise_f.svg" alt="" height="24"> [fnoise](https://fnyx-group.org/en/fnoise/)
+
+An app to quiet the noise in your head, and the noise of your phone.<br>
+In preparation, for iPhone and Android.
+
+### <img src="assets/ftower_f.svg" alt="" height="24"> [ftower](https://fnyx-group.org/en/ftower/)
+
+An encrypted messenger that works without cell towers, mobile network or Internet.<br>
+At the research stage, for iPhone and Android.
 
 ## Contact
 
