@@ -28,4 +28,6 @@ At the research stage, for iPhone and Android.
 
 Write to contact@fnyx-group.org, in English or French. To report a security issue, follow the SECURITY.md file of the repository concerned.
 
+fnyx-group is a [non-profit association under the French law of 1901](https://fnyx-group.org/en/association/).
+
 More on [fnyx-group.org](https://fnyx-group.org).
