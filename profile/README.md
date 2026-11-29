@@ -30,4 +30,4 @@ Write to contact@fnyx-group.org, in English or French. To report a security issu
 
 fnyx-group is a [non-profit association under the French law of 1901](https://fnyx-group.org/en/association/).
 
-More on [fnyx-group.org](https://fnyx-group.org).
+More on [fnyx-group.org](https://fnyx-group.org/en/).
