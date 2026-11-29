@@ -1,10 +1,7 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/fnyx-group_logo_blanc.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/fnyx-group_logo_noir.svg">
-    <img alt="fnyx-group" src="assets/fnyx-group_logo_noir.svg" width="280">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.svg">
+  <img alt="fnyx-group" src="assets/banner.svg">
+</picture>
 
 fnyx-group makes free apps to help people. The code is open source, and your data stays on your phone, encrypted. There is no account, no advertising and no tracking.
 
