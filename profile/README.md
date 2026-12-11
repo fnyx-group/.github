@@ -14,15 +14,10 @@
 An app to quit porn, including AI-generated porn.<br>
 In development, for iPhone and Android.
 
-### <img src="assets/fnoise_f.svg" alt="" height="24"> [fnoise](https://fnyx-group.org/en/fnoise/)
+### <img src="assets/fcorn_f.svg" alt="" height="24"> [fcorn](https://fnyx-group.org/en/fcorn/)
 
-An app to quiet the noise in your head, and the noise of your phone.<br>
-In preparation, for iPhone and Android.
-
-### <img src="assets/ftower_f.svg" alt="" height="24"> [ftower](https://fnyx-group.org/en/ftower/)
-
-An encrypted messenger that works without cell towers, mobile network or Internet.<br>
-At the research stage, for iPhone and Android.
+An open list of porn sites to block.<br>
+In research.
 
 ## Contact
 
